@@ -3,6 +3,10 @@
 <br/>SharePoint API endpoint and metadata explorer app.
 * [StackEdit](https://stackedit.io)
 <br/>Online Markdown editor.
+* [SVG Path Visualizer](https://svg-path-visualizer.netlify.app)
+<br/>Enter a SVG path data to visualize and explain.
+* [SP Editor](https://github.com/tavikukko/Chrome-SP-Editor)
+<br/>A Google Chrome Extension for creating and updating files (js, css) in SharePoint Online from Chrome Developer Tools.
 
 # Sites
 * [SharePoint Maven](https://sharepointmaven.com/blog-sharepoint-best-practices)
