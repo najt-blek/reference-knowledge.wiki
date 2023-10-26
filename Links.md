@@ -7,6 +7,10 @@
 <br/>Enter a SVG path data to visualize and explain.
 * [SP Editor](https://github.com/tavikukko/Chrome-SP-Editor)
 <br/>A Google Chrome Extension for creating and updating files (js, css) in SharePoint Online from Chrome Developer Tools.
+* [ToHTML](https://tohtml.com)
+<br/>Online syntax highlighting tool.
+* [SharePoint Online CSS Classes](https://zerg00s.github.io/sp-modern-classes)
+<br/>JSON column formatting and SPFx solution SharePoint Online CSS classes visualizer.
 
 # Sites
 * [SharePoint Maven](https://sharepointmaven.com/blog-sharepoint-best-practices)
