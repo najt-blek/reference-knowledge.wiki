@@ -6,7 +6,7 @@
 - exclude rows over the threshold
 - initial data table
 
-|UserId|Date|Workload|
+|UserID|Date|Value|
 |--|--|--|
 |2254|26.10.2023|100|
 |2270|26.10.2023|0|
@@ -20,19 +20,19 @@
 
 ## Solution #1
 
-- group, add index and sort from the largers workload down
+- group, add index and sort from the largest value down
 
 ```
 Group = Table.Group(
   Source,
-  {"UserId", "Date"},
+  {"UserID", "Date"},
   {
     {
 	  "Group",
 	  each Table.AddIndexColumn(
 	    Table.Sort(
 		  _,
-		  {"Workload", Order.Descending}
+		  {"Value", Order.Descending}
 		),
 		"Index",
 		0,
@@ -73,7 +73,7 @@ Totals = Table.TransformColumns(
 ```
 Group = Table.Group(
   Source,
-  {"ID", "Date"},
+  {"UserID", "Date"},
   {
     {
 	  "Grouped",
