@@ -1,6 +1,1 @@
-# PowerAutomate
-# PowerApps
-# PowerQuery
-# SharePoint
-# PowerShell
-
+see pages
