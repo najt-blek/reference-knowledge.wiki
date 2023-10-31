@@ -89,28 +89,31 @@ Group = Table.Group(
 - calculate running total within group with List.Generate function and iteration loop
 
 ```
-Totals = Table.AddColumn(
-  Group,
-  "GroupedWithTotals",
-  each Table.FromRecords(
-    List.Generate(
-      () => [
-	    total = Table.Column(_[Grouped],"Value"){0},
-	    i = 0,
-	    max = List.Count(Table.Column(_[Grouped],"Value")),
-	    all = _[Grouped],
-	    rec = _[Grouped]{0}
-	  ],
-	  each [i] < [max],
-	  each [
-	    total = [total] + [all]{[i]+1}[Value],
-	    i = [i] + 1,
-	    max = [max],
-	    all=[all],
-	    rec = [all]{[i]+1}
-	  ],
-	  each [[total]] & [rec]
-    )
-  )
+Totals = Table.TransformColumns(
+	Group,
+	{
+		"Grouped",
+		each Table.FromRecords(
+			List.Generate(
+				() => [
+					total = Table.Column(_,"Value"){0},
+					i = 0,
+					max = List.Count(Table.Column(_,"Value")),
+					all = _,
+					rec = _{0}
+				],
+				each [i] < [max],
+				each [
+					total = [total] + [all]{[i]+1}[Value],
+					i = [i] + 1,
+					max = [max],
+					all=[all],
+					rec = [all]{[i]+1}
+				],
+				each [[total]] & [rec]
+			)
+		)
+	}
 )
+
 ```
