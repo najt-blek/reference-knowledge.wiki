@@ -118,5 +118,6 @@ Totals = Table.TransformColumns(
 
 ```
 
-### Reference file
-[RunningTotals.xlsx](https://github.com/najt-blek/reference-knowledge/files/13216089/RunningTotals.xlsx)
+## References
+- [RunningTotals.xlsx](https://github.com/najt-blek/reference-knowledge/files/13216089/RunningTotals.xlsx)
+- [Create Running Totals in Power Query M (Ultimate Guide) | BI Gorilla](https://gorilla.bi/power-query/running-total/)
