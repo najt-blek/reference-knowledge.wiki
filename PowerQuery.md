@@ -117,3 +117,6 @@ Totals = Table.TransformColumns(
 )
 
 ```
+
+### Reference file
+[RunningTotals.xlsx](https://github.com/najt-blek/reference-knowledge/files/13216089/RunningTotals.xlsx)
